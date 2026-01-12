@@ -23,7 +23,8 @@ int main() {
         for (i = 1; i <= n; ++i) {
             fact *= i;
         }
-        printf("Factorial result = %llu\n", fact);
+        printf("FINAL ANSWER = %llu\n", fact);
+
     }
 
     return 0;
