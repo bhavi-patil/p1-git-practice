@@ -1,0 +1,140 @@
+sudo apt install git
+
+git --version
+
+man git
+
+introduce yourself
+git config --global user.name "YOUR NAME"
+git config --global user.email "YOUR EMAIL ID"
+
+
+cd Desktop/
+mkdir projectX
+cd projectX/
+vim pg1.c
+
+#include <stdio.h>
+int main() {
+    int n, i;
+    unsigned long long fact = 1;
+    printf("Enter an integer: ");
+    scanf("%d", &n);
+
+    // shows error if the user enters a negative integer
+    if (n < 0)
+        printf("Error! Factorial of a negative number doesn't exist.");
+    else {
+        for (i = 1; i <= n; ++i) {
+            fact *= i;
+        }
+        printf("Factorial of %d = %llu \n", n, fact);
+    }
+
+    return 0;
+}
+
+git init
+
+git add .
+
+git commit -m "first changes"
+
+
+modify code
+
+git diff
+
+git add main.c
+
+git diff --cached
+
+git status
+
+git commit -m "second change"
+
+run again git diff --cached  git status
+
+git log
+
+
+git branch
+
+git branch bugfix
+
+git checkout bugfix
+
+git branch -d (branch to delete)
+
+git branch
+
+# to show merge conflict
+
+git checkout master
+
+# do change
+git diff
+
+git add main.c
+
+git commit -m "merge conflict change"
+
+git checkout bugfix
+
+# do another change
+
+git add main.c
+
+git commit -m "merge conflict change in bugfix"
+
+git checkout master
+/* Merge conflict scenario */
+git merge bugfix
+
+******
+Auto-merging main.c
+CONFLICT (content): Merge conflict in main.c
+Automatic merge failed; fix conflicts and then commit the result.
+********
+
+git add main.c
+
+git commit -m "merge conflict resolve  in bugfix"
+
+To abort
+git merge --abort
+
+git status
+
+
+git clone <link>
+
+git push origin main
+
+git init
+
+first create a repoin github 
+git remote add origin <link>
+
+git remote -v
+
+Rename git branch -M main
+
+git push origin main
+
+git push -u origin main
+
+
+git pull origin main
+
+/* The git pull command is used to fetch and merge changes from a remote repository into your local branch.*/
+
+/*This fetches changes from the remote main branch and merges them into the local main branch.*/
+
+Fetch without merging (useful for checking changes first):
+git fetch origin
+
+Rebase instead of merge:
+
+git pull --rebase origin main
+
