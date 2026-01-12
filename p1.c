@@ -13,6 +13,12 @@ int main() {
         return 0;
     }
 
+    if (n > 20) {
+        printf("Number too large, overflow risk\n");
+        return 0;
+    }
+
+
     else {
         for (i = 1; i <= n; ++i) {
             fact *= i;
