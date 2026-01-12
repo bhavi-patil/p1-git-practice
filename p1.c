@@ -4,7 +4,8 @@ int main() {
     int n, i;
     unsigned long long fact = 1;
 
-    printf("Enter an integer: ");
+    printf("Enter a non-negative integer (0–20): ");
+
     scanf("%d", &n);
 
     if (n < 0) {
