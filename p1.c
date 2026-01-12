@@ -23,7 +23,7 @@ int main() {
         for (i = 1; i <= n; ++i) {
             fact *= i;
         }
-        printf("FINAL ANSWER = %llu\n", fact);
+        printf("Factorial of %d (valid range 0-20) = %llu\n", n, fact);
 
     }
 
